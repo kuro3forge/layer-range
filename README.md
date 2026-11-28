@@ -1,2 +1,5 @@
 # layer-range
-Lightweight C++ utilities and helpers (layer-range)
+
+Lightweight `C++` utilities maintained by @kuro3forge.
+
+- Focus: Observability first: logs that answer the question.
